@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# C++ build artifacts
+cpp_modules/*.so
+cpp_modules/*.pyd
+cpp_modules/build/
+cpp_modules/CMakeFiles/
+cpp_modules/CMakeCache.txt
+cpp_modules/cmake_install.cmake
+cpp_modules/Makefile
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
